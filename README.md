@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0012-integer-to-roman) |
 | [0319-bulb-switcher](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
