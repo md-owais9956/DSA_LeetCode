@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0836-rectangle-overlap) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0940-distinct-subsequences-ii) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0486-predict-the-winner](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0486-predict-the-winner) |
+| [0509-fibonacci-number](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/md-owais9956/DSA_LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Game Theory
 |  |
@@ -741,6 +744,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/md-owais9956/DSA_LeetCode/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/md-owais9956/DSA_LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
